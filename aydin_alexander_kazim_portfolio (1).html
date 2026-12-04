@@ -1,0 +1,1649 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aydin Alexander Kazim | Nursing &amp; Health Sciences Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#071122',
+                            900: '#0B192C',
+                            800: '#132744',
+                            700: '#1D3861',
+                        },
+                        teal: {
+                            50: '#F0FDFA',
+                            100: '#CCFBF1',
+                            500: '#14B8A6',
+                            600: '#0D9488',
+                            700: '#0F766E',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Visual indicators when Live Edit Mode is active */
+        body.edit-mode-active [data-editable="true"] {
+            outline: 2px dashed rgba(13, 148, 136, 0.55);
+            outline-offset: 4px;
+            border-radius: 6px;
+            cursor: text;
+            transition: outline-color 0.15s ease, background-color 0.15s ease;
+        }
+        body.edit-mode-active [data-editable="true"]:hover,
+        body.edit-mode-active [data-editable="true"]:focus {
+            outline: 2px solid #0D9488;
+            background-color: rgba(240, 253, 250, 0.75);
+        }
+        body.edit-mode-active .edit-only {
+            display: inline-flex !important;
+        }
+        body.edit-mode-active .edit-only-block {
+            display: block !important;
+        }
+        body.edit-mode-active .edit-only-flex {
+            display: flex !important;
+        }
+        .edit-only, .edit-only-block, .edit-only-flex {
+            display: none;
+        }
+
+        /* Clean Print-to-PDF Stylesheet for Embedded Résumé */
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #printable-resume, #printable-resume * {
+                visibility: visible;
+            }
+            #printable-resume {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                box-shadow: none !important;
+                border: none !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.bottom-4{bottom:1rem}.bottom-5{bottom:1.25rem}.left-4{left:1rem}.right-5{right:1.25rem}.top-0{top:0px}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.mx-3{margin-left:0.75rem;margin-right:0.75rem}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:0.5rem}.mb-2\.5{margin-bottom:0.625rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.mt-6{margin-top:1.5rem}.mb-5{margin-bottom:1.25rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-24{height:6rem}.h-3{height:0.75rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-9{height:2.25rem}.h-full{height:100%}.max-h-\[75vh\]{max-height:75vh}.w-10{width:2.5rem}.w-2{width:0.5rem}.w-2\.5{width:0.625rem}.w-24{width:6rem}.w-3{width:0.75rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-9{width:2.25rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-5xl{max-width:64rem}.max-w-6xl{max-width:72rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.shrink{flex-shrink:1}.shrink-0{flex-shrink:0}.grow{flex-grow:1}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-10{gap:2.5rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.scroll-smooth{scroll-behavior:smooth}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.rounded-r-2xl{border-top-right-radius:1rem;border-bottom-right-radius:1rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-l-4{border-left-width:4px}.border-t{border-top-width:1px}.border-navy-700{--tw-border-opacity:1;border-color:rgb(29 56 97 / var(--tw-border-opacity, 1))}.border-navy-800{--tw-border-opacity:1;border-color:rgb(19 39 68 / var(--tw-border-opacity, 1))}.border-navy-900{--tw-border-opacity:1;border-color:rgb(11 25 44 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-200\/70{border-color:rgb(226 232 240 / 0.7)}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-teal-200{--tw-border-opacity:1;border-color:rgb(153 246 228 / var(--tw-border-opacity, 1))}.border-teal-400\/40{border-color:rgb(45 212 191 / 0.4)}.border-teal-600{--tw-border-opacity:1;border-color:rgb(13 148 136 / var(--tw-border-opacity, 1))}.border-teal-600\/50{border-color:rgb(13 148 136 / 0.5)}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211 / var(--tw-border-opacity, 1))}.border-teal-600\/60{border-color:rgb(13 148 136 / 0.6)}.bg-navy-700{--tw-bg-opacity:1;background-color:rgb(29 56 97 / var(--tw-bg-opacity, 1))}.bg-navy-800{--tw-bg-opacity:1;background-color:rgb(19 39 68 / var(--tw-bg-opacity, 1))}.bg-navy-900{--tw-bg-opacity:1;background-color:rgb(11 25 44 / var(--tw-bg-opacity, 1))}.bg-navy-900\/90{background-color:rgb(11 25 44 / 0.9)}.bg-navy-950{--tw-bg-opacity:1;background-color:rgb(7 17 34 / var(--tw-bg-opacity, 1))}.bg-navy-950\/75{background-color:rgb(7 17 34 / 0.75)}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-400{--tw-bg-opacity:1;background-color:rgb(148 163 184 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-teal-50{--tw-bg-opacity:1;background-color:rgb(240 253 250 / var(--tw-bg-opacity, 1))}.bg-teal-500{--tw-bg-opacity:1;background-color:rgb(20 184 166 / var(--tw-bg-opacity, 1))}.bg-teal-600{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.bg-teal-600\/30{background-color:rgb(13 148 136 / 0.3)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-teal-400{--tw-bg-opacity:1;background-color:rgb(45 212 191 / var(--tw-bg-opacity, 1))}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.from-white{--tw-gradient-from:#fff var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 255 255 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-slate-50{--tw-gradient-to:rgb(248 250 252 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #f8fafc var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-slate-100\/80{--tw-gradient-to:rgb(241 245 249 / 0.8) var(--tw-gradient-to-position)}.object-cover{object-fit:cover}.p-1\.5{padding:0.375rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-1\.5{padding-bottom:0.375rem}.pb-16{padding-bottom:4rem}.pb-4{padding-bottom:1rem}.pb-5{padding-bottom:1.25rem}.pb-6{padding-bottom:1.5rem}.pl-5{padding-left:1.25rem}.pt-1{padding-top:0.25rem}.pt-12{padding-top:3rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.pt-5{padding-top:1.25rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.font-display{font-family:Plus Jakarta Sans, sans-serif}.font-sans{font-family:Inter, sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-\[1\.15\]{line-height:1.15}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-navy-900{--tw-text-opacity:1;color:rgb(11 25 44 / var(--tw-text-opacity, 1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-teal-200{--tw-text-opacity:1;color:rgb(153 246 228 / var(--tw-text-opacity, 1))}.text-teal-400{--tw-text-opacity:1;color:rgb(45 212 191 / var(--tw-text-opacity, 1))}.text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110 / var(--tw-text-opacity, 1))}.text-teal-800{--tw-text-opacity:1;color:rgb(17 94 89 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-teal-300{--tw-text-opacity:1;color:rgb(94 234 212 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.underline-offset-4{text-underline-offset:4px}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.selection\:bg-teal-600 *::selection{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.selection\:text-white *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-teal-600::selection{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.file\:mr-3::file-selector-button{margin-right:0.75rem}.file\:rounded-xl::file-selector-button{border-radius:0.75rem}.file\:border-0::file-selector-button{border-width:0px}.file\:bg-teal-50::file-selector-button{--tw-bg-opacity:1;background-color:rgb(240 253 250 / var(--tw-bg-opacity, 1))}.file\:px-4::file-selector-button{padding-left:1rem;padding-right:1rem}.file\:py-2::file-selector-button{padding-top:0.5rem;padding-bottom:0.5rem}.file\:text-xs::file-selector-button{font-size:0.75rem;line-height:1rem}.file\:font-semibold::file-selector-button{font-weight:600}.file\:text-teal-700::file-selector-button{--tw-text-opacity:1;color:rgb(15 118 110 / var(--tw-text-opacity, 1))}.hover\:border-teal-600:hover{--tw-border-opacity:1;border-color:rgb(13 148 136 / var(--tw-border-opacity, 1))}.hover\:bg-navy-700:hover{--tw-bg-opacity:1;background-color:rgb(29 56 97 / var(--tw-bg-opacity, 1))}.hover\:bg-navy-800:hover{--tw-bg-opacity:1;background-color:rgb(19 39 68 / var(--tw-bg-opacity, 1))}.hover\:bg-navy-900:hover{--tw-bg-opacity:1;background-color:rgb(11 25 44 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-950:hover{--tw-bg-opacity:1;background-color:rgb(76 5 25 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-500:hover{--tw-bg-opacity:1;background-color:rgb(20 184 166 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-600:hover{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-700:hover{--tw-bg-opacity:1;background-color:rgb(15 118 110 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-100:hover{--tw-bg-opacity:1;background-color:rgb(204 251 241 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-500:hover{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.hover\:text-navy-900:hover{--tw-text-opacity:1;color:rgb(11 25 44 / var(--tw-text-opacity, 1))}.hover\:text-rose-200:hover{--tw-text-opacity:1;color:rgb(254 205 211 / var(--tw-text-opacity, 1))}.hover\:text-teal-700:hover{--tw-text-opacity:1;color:rgb(15 118 110 / var(--tw-text-opacity, 1))}.hover\:text-teal-800:hover{--tw-text-opacity:1;color:rgb(17 94 89 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.hover\:file\:bg-teal-100::file-selector-button:hover{--tw-bg-opacity:1;background-color:rgb(204 251 241 / var(--tw-bg-opacity, 1))}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-teal-600:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(13 148 136 / var(--tw-ring-opacity, 1))}.group:hover .group-hover\:bg-teal-600{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.group:hover .group-hover\:text-teal-300{--tw-text-opacity:1;color:rgb(94 234 212 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-teal-400{--tw-text-opacity:1;color:rgb(45 212 191 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:inline-block{display:inline-block}.sm\:inline{display:inline}.sm\:w-auto{width:auto}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-end{align-items:flex-end}.sm\:items-center{align-items:center}.sm\:justify-start{justify-content:flex-start}.sm\:justify-between{justify-content:space-between}.sm\:p-10{padding:2.5rem}.sm\:p-6{padding:1.5rem}.sm\:p-8{padding:2rem}.sm\:p-7{padding:1.75rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-left{text-align:left}.sm\:text-right{text-align:right}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:inline{display:inline}.md\:flex{display:flex}.md\:h-20{height:5rem}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-end{align-items:flex-end}.md\:py-24{padding-top:6rem;padding-bottom:6rem}.md\:pb-24{padding-bottom:6rem}.md\:pt-20{padding-top:5rem}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:flex{display:flex}.lg\:hidden{display:none}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:gap-12{gap:3rem}.lg\:gap-14{gap:3.5rem}.lg\:px-8{padding-left:2rem;padding-right:2rem}.lg\:text-4xl{font-size:2.25rem;line-height:2.5rem}.lg\:text-5xl{font-size:3rem;line-height:1}}</style></head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-teal-600 selection:text-white">
+
+    <!-- LIVE EDITOR STUDIO BAR (Can be hidden completely for recruiters or exported cleanly) -->
+    <div id="live-editor-bar" class="no-print bg-navy-950 text-white border-b border-teal-600/50 px-4 py-2.5 sticky top-0 z-50 shadow-md hidden">
+        <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2.5">
+            <div class="flex items-center gap-2.5">
+                <span id="editor-status-dot" class="inline-block w-2.5 h-2.5 rounded-full bg-slate-400"></span>
+                <span class="font-display font-bold text-xs sm:text-sm tracking-tight">Portfolio Live Studio</span>
+                <span id="editor-status-badge" class="px-2 py-0.5 rounded-md bg-navy-800 text-slate-300 text-[11px] font-medium border border-navy-700">Preview Mode</span>
+                <span id="autosave-indicator" class="hidden sm:inline-block text-[11px] text-teal-400 font-medium">• Auto-saved locally</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+                <!-- Toggle Edit / Preview Mode -->
+                <button id="toggle-edit-mode-btn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-white text-xs font-semibold shadow-xs transition-colors bg-teal-600 hover:bg-teal-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pencil" aria-hidden="true" class="lucide lucide-pencil w-3.5 h-3.5"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path><path d="m15 5 4 4"></path></svg>
+                    <span id="toggle-edit-label">Edit Site</span>
+                </button>
+
+                <!-- Export Clean Standalone HTML -->
+                <button id="export-html-btn" type="button" title="Download a clean standalone HTML file with your edits saved and editor bar hidden for recruiters" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-800 hover:bg-navy-700 text-slate-100 border border-navy-700 text-xs font-semibold transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="download" aria-hidden="true" class="lucide lucide-download w-3.5 h-3.5 text-teal-400"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg>
+                    <span>Export HTML</span>
+                </button>
+
+                <!-- Reset to Default -->
+                <button id="reset-site-btn" type="button" title="Reset all text and artifacts to original defaults" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-navy-900 hover:bg-rose-950 text-slate-300 hover:text-rose-200 border border-navy-800 text-xs font-medium transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="rotate-ccw" aria-hidden="true" class="lucide lucide-rotate-ccw w-3.5 h-3.5"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
+                    <span class="hidden md:inline">Reset</span>
+                </button>
+
+                <!-- Hide Toolbar Completely for Sharing / Presenting -->
+                <button id="hide-editor-bar-btn" type="button" title="Hide this toolbar while presenting or sharing" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-navy-800 text-xs transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="eye-off" aria-hidden="true" class="lucide lucide-eye-off w-3.5 h-3.5"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.8 10.8 0 0 1-1.444 2.49"></path><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"></path><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"></path><path d="m2 2 20 20"></path></svg>
+                    <span class="hidden sm:inline">Hide Bar</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Subtle Floating Re-open Studio Pill (Visible only when toolbar is hidden) -->
+    <button id="show-editor-bar-btn" type="button" title="Open Live Site Editor" class="no-print fixed bottom-4 left-4 z-40 items-center gap-1.5 px-3 py-2 rounded-full bg-navy-900/90 hover:bg-navy-900 text-white text-xs font-semibold shadow-lg border border-navy-700 backdrop-blur-xs transition-all inline-flex">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pencil" aria-hidden="true" class="lucide lucide-pencil w-3.5 h-3.5 text-teal-400"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path><path d="m15 5 4 4"></path></svg>
+        <span>Edit Page</span>
+    </button>
+
+    <!-- Top Context Strip (Privacy-Safe) -->
+    <div class="bg-navy-900 text-slate-200 text-xs py-2 px-4 border-b border-navy-800">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1 text-center sm:text-left">
+            <span class="flex items-center gap-2">
+                <span class="inline-block w-2 h-2 rounded-full bg-teal-500"></span>
+                <span data-editable="true" data-key="bannerText"><strong>LinkedIn says what I can do. This site shows the proof.</strong> — Nursing &amp; Health Sciences Portfolio</span>
+            </span>
+            <span data-editable="true" data-key="bannerLocation" class="text-slate-300">River Forest / Chicagoland, IL • Open to Nurse Externships &amp; Clinical Roles</span>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header id="main-header" class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-xs">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Brand / Exact LinkedIn Name -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-navy-900 text-white flex items-center justify-center font-display font-bold text-lg tracking-tight group-hover:bg-teal-600 transition-colors shadow-xs">
+                        AK
+                    </div>
+                    <div>
+                        <div class="font-display font-bold text-navy-900 text-base sm:text-lg leading-tight">Aydin Alexander Kazim</div>
+                        <div class="text-xs text-slate-600 font-medium">Nursing &amp; Health Sciences</div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-700">
+                    <a href="#home" class="hover:text-navy-900 transition-colors py-2">Home</a>
+                    <a href="#about" class="hover:text-navy-900 transition-colors py-2">About</a>
+                    <a href="#work" class="text-teal-700 font-semibold hover:text-teal-800 transition-colors py-2 flex items-center gap-1.5">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-check-2" aria-hidden="true" class="lucide lucide-file-check-2 w-4 h-4"><path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="m14 20 2 2 4-4"></path></svg>
+                        Work
+                    </a>
+                    <a href="#skills" class="hover:text-navy-900 transition-colors py-2">Skills</a>
+                    <a href="#resume" class="hover:text-navy-900 transition-colors py-2">Résumé</a>
+                    <a href="#contact" class="hover:text-navy-900 transition-colors py-2">Contact</a>
+                </nav>
+
+                <!-- Quick Recruiter Action Buttons (Desktop) -->
+                <div class="hidden md:flex items-center gap-2.5">
+                    <a href="https://www.linkedin.com/in/aydin-kazim-b24473386/" target="_blank" rel="noopener noreferrer" aria-label="Visit Aydin Alexander Kazim on LinkedIn" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold text-navy-900 bg-slate-100 hover:bg-slate-200 border border-slate-300 transition-colors">
+                        <i data-lucide="linkedin" class="w-3.5 h-3.5 text-navy-900"></i>
+                        LinkedIn Profile
+                    </a>
+                    <a href="#resume" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold text-white bg-navy-900 hover:bg-navy-800 shadow-xs transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" aria-hidden="true" class="lucide lucide-file-text w-3.5 h-3.5 text-teal-400"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+                        View Résumé
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Navigation Menu" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:text-navy-900 hover:bg-slate-100 transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="menu" aria-hidden="true" class="lucide lucide-menu w-6 h-6"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-1.5 shadow-lg">
+            <a href="#home" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-800 hover:bg-slate-50">1. Home</a>
+            <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-800 hover:bg-slate-50">2. About</a>
+            <a href="#work" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-teal-800 bg-teal-50">3. Work (Academic Artifacts)</a>
+            <a href="#skills" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-800 hover:bg-slate-50">Skills &amp; Keywords</a>
+            <a href="#resume" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-800 hover:bg-slate-50">4. Résumé</a>
+            <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-800 hover:bg-slate-50">5. Contact</a>
+            <div class="pt-3 mt-3 border-t border-slate-200 grid grid-cols-2 gap-2.5">
+                <a href="https://www.linkedin.com/in/aydin-kazim-b24473386/" target="_blank" rel="noopener noreferrer" class="mobile-nav-link flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-semibold text-navy-900 bg-slate-100 border border-slate-300">
+                    <i data-lucide="linkedin" class="w-4 h-4 text-navy-900"></i>
+                    LinkedIn
+                </a>
+                <a href="#resume" class="mobile-nav-link flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-semibold text-white bg-navy-900">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" aria-hidden="true" class="lucide lucide-file-text w-4 h-4 text-teal-400"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+                    Résumé PDF
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- REQUIRED PART 1: HOME -->
+        <section id="home" class="bg-gradient-to-b from-white via-slate-50 to-slate-100/80 pt-12 pb-16 md:pt-20 md:pb-24 border-b border-slate-200">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                    <!-- Left Column: Exact LinkedIn Name, Headline & Brand Statement -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-xs font-semibold tracking-wide">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="stethoscope" aria-hidden="true" class="lucide lucide-stethoscope w-3.5 h-3.5 text-teal-700"><path d="M11 2v2"></path><path d="M5 2v2"></path><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"></path><path d="M8 15a6 6 0 0 0 12 0v-3"></path><circle cx="20" cy="10" r="2"></circle></svg>
+                            <span data-editable="true" data-key="heroBadge">Nursing &amp; Health Sciences Student at Dominican University</span>
+                        </div>
+
+                        <div>
+                            <h1 data-editable="true" data-key="heroName" class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy-900 tracking-tight leading-[1.15]">
+                                Aydin Alexander Kazim
+                            </h1>
+                            <!-- LinkedIn Headline -->
+                            <p data-editable="true" data-key="heroHeadline" class="mt-2 font-display text-lg sm:text-xl font-bold text-teal-700 leading-snug">
+                                Nursing &amp; Health Sciences Student at Dominican University | Analytical Problem-Solver &amp; Patient Care Advocate
+                            </p>
+                        </div>
+
+                        <!-- Personal Brand Statement (Mirroring Week 11 LinkedIn & Hire Dominican) -->
+                        <div class="bg-white border-l-4 border-teal-600 rounded-r-2xl p-5 sm:p-6 shadow-xs border border-slate-200">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                                <span class="text-xs font-bold uppercase tracking-wider text-slate-600">Week 11 Personal Brand Statement</span>
+                                <span class="text-xs font-semibold text-teal-800 bg-teal-50 px-2.5 py-0.5 rounded-md border border-teal-200">Synced with LinkedIn &amp; Hire Dominican</span>
+                            </div>
+                            <p data-editable="true" data-key="brandStatement" class="text-slate-800 text-base sm:text-lg leading-relaxed">
+                                I am a Nursing and Health Sciences student at Dominican University combining foundational clinical sciences—Human Anatomy, Chemistry, Lifespan Psychology, and Healthcare Ethics—with an Associate degree from DeVry University and two years of hands-on hardware diagnostics experience at Telezygology, Inc. to deliver precise, ethical, and patient-centered care.
+                            </p>
+                        </div>
+
+                        <!-- Descriptive Action Links -->
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+                            <a href="#work" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-semibold text-sm shadow-sm transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="folder-open-dot" aria-hidden="true" class="lucide lucide-folder-open-dot w-4 h-4 text-teal-400"><path d="m6 14 1.45-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.55 6a2 2 0 0 1-1.94 1.5H4a2 2 0 0 1-2-2V5c0-1.1.9-2 2-2h3.93a2 2 0 0 1 1.66.9l.82 1.2a2 2 0 0 0 1.66.9H18a2 2 0 0 1 2 2v2"></path><circle cx="14" cy="15" r="1"></circle></svg>
+                                Explore My Academic Work &amp; Proof
+                            </a>
+                            <a href="#resume" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white hover:bg-slate-100 text-navy-900 font-semibold text-sm border border-slate-300 transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" aria-hidden="true" class="lucide lucide-file-text w-4 h-4 text-teal-700"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+                                Read My Full Résumé
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Professional Headshot & Recruiter Snapshot Card -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-white rounded-3xl border border-slate-200 shadow-lg p-6 sm:p-8">
+                            <!-- Headshot Section with Upload / URL Controls in Edit Mode -->
+                            <div class="flex flex-col sm:flex-row items-center gap-5 pb-6 mb-6 border-b border-slate-200 text-center sm:text-left">
+                                <div class="relative group shrink-0">
+                                    <div class="w-24 h-24 rounded-2xl overflow-hidden bg-navy-900 border-2 border-teal-600 shadow-sm">
+                                        <img id="headshot-img" src="data:image/jpeg;base64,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" alt="Professional headshot of Aydin Alexander Kazim, Nursing and Health Sciences student at Dominican University" class="w-full h-full object-cover">
+                                    </div>
+                                    <button id="open-headshot-modal-btn" type="button" class="edit-only mt-2 w-full items-center justify-center gap-1 px-2 py-1 rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-[11px] font-semibold shadow-xs transition-colors">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="camera" aria-hidden="true" class="lucide lucide-camera w-3 h-3"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"></path><circle cx="12" cy="13" r="3"></circle></svg>
+                                        <span>Change Photo</span>
+                                    </button>
+                                </div>
+                                <div>
+                                    <span data-editable="true" data-key="cardBadge" class="inline-block px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 text-xs font-semibold mb-1.5">
+                                        B.S.N. / Nursing Track
+                                    </span>
+                                    <h2 data-editable="true" data-key="cardName" class="font-display font-bold text-navy-900 text-xl">Aydin Alexander Kazim</h2>
+                                    <p data-editable="true" data-key="cardLocation" class="text-xs text-slate-600 flex items-center justify-center sm:justify-start gap-1 mt-1">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin" aria-hidden="true" class="lucide lucide-map-pin w-3.5 h-3.5 text-teal-700"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                        River Forest / Chicagoland, IL
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Key Credentials Summary -->
+                            <div class="space-y-4 text-sm">
+                                <div class="flex items-start gap-3">
+                                    <div class="p-2 rounded-xl bg-teal-50 text-teal-700 shrink-0 mt-0.5">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="graduation-cap" aria-hidden="true" class="lucide lucide-graduation-cap w-4 h-4"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg>
+                                    </div>
+                                    <div>
+                                        <div data-editable="true" data-key="snapEdu1Title" class="font-semibold text-navy-900">Dominican University</div>
+                                        <div data-editable="true" data-key="snapEdu1Sub" class="text-slate-600 text-xs">Nursing &amp; Health Sciences (2025 – Present)</div>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3">
+                                    <div class="p-2 rounded-xl bg-slate-100 text-navy-900 shrink-0 mt-0.5">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="award" aria-hidden="true" class="lucide lucide-award w-4 h-4"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg>
+                                    </div>
+                                    <div>
+                                        <div data-editable="true" data-key="snapEdu2Title" class="font-semibold text-navy-900">DeVry University</div>
+                                        <div data-editable="true" data-key="snapEdu2Sub" class="text-slate-600 text-xs">Associate Degree Graduate (Completed 2024)</div>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3">
+                                    <div class="p-2 rounded-xl bg-teal-50 text-teal-700 shrink-0 mt-0.5">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cpu" aria-hidden="true" class="lucide lucide-cpu w-4 h-4"><path d="M12 20v2"></path><path d="M12 2v2"></path><path d="M17 20v2"></path><path d="M17 2v2"></path><path d="M2 12h2"></path><path d="M2 17h2"></path><path d="M2 7h2"></path><path d="M20 12h2"></path><path d="M20 17h2"></path><path d="M20 7h2"></path><path d="M7 20v2"></path><path d="M7 2v2"></path><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="8" y="8" width="8" height="8" rx="1"></rect></svg>
+                                    </div>
+                                    <div>
+                                        <div data-editable="true" data-key="snapExpTitle" class="font-semibold text-navy-900">Telezygology, Inc.</div>
+                                        <div data-editable="true" data-key="snapExpSub" class="text-slate-600 text-xs">Electronics Bench Technician • Des Plaines, IL (May 2023 – April 2025)</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Proof Counter Footer -->
+                            <div class="mt-6 pt-5 border-t border-slate-200 grid grid-cols-3 gap-2 text-center">
+                                <div class="bg-slate-50 rounded-xl p-2.5 border border-slate-200/70">
+                                    <div id="artifact-count-stat" class="font-display font-bold text-navy-900 text-lg">1</div>
+                                    <div class="text-xs text-slate-600 font-medium">Course Artifacts</div>
+                                </div>
+                                <div class="bg-slate-50 rounded-xl p-2.5 border border-slate-200/70">
+                                    <div data-editable="true" data-key="stat2Val" class="font-display font-bold text-teal-700 text-lg">CPR</div>
+                                    <div data-editable="true" data-key="stat2Lbl" class="text-xs text-slate-600 font-medium">NewLifeCPR</div>
+                                </div>
+                                <div class="bg-slate-50 rounded-xl p-2.5 border border-slate-200/70">
+                                    <div data-editable="true" data-key="stat3Val" class="font-display font-bold text-navy-900 text-lg">2 Yrs</div>
+                                    <div data-editable="true" data-key="stat3Lbl" class="text-xs text-slate-600 font-medium">Diagnostics QA</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REQUIRED PART 2: ABOUT -->
+        <section id="about" class="py-16 md:py-24 bg-white border-b border-slate-200">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+                    <div class="lg:col-span-5 space-y-4">
+                        <span class="text-xs font-bold uppercase tracking-widest text-teal-700">02 • About Me</span>
+                        <h2 data-editable="true" data-key="aboutHeading" class="font-display text-2xl sm:text-3xl font-bold text-navy-900 leading-tight">
+                            Technical Diagnostic Precision Meets Patient-Centered Nursing Care.
+                        </h2>
+                        <p data-editable="true" data-key="aboutSubtext" class="text-slate-600 text-sm leading-relaxed">
+                            A résumé lists courses and job titles; this portfolio demonstrates how I analyze clinical evidence, verify safety, and advocate for patients.
+                        </p>
+                        <!-- Three Core Pillars -->
+                        <div class="pt-3 space-y-3">
+                            <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
+                                <div class="w-9 h-9 rounded-xl bg-navy-900 text-white flex items-center justify-center shrink-0">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="microscope" aria-hidden="true" class="lucide lucide-microscope w-4 h-4 text-teal-400"><path d="M6 18h8"></path><path d="M3 22h18"></path><path d="M14 22a7 7 0 1 0 0-14h-1"></path><path d="M9 14h2"></path><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"></path><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"></path></svg>
+                                </div>
+                                <div>
+                                    <div data-editable="true" data-key="pillar1Title" class="text-sm font-semibold text-navy-900">Evidence-Based Clinical Science</div>
+                                    <div data-editable="true" data-key="pillar1Desc" class="text-xs text-slate-600">Physiological &amp; quantitative lab accuracy</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
+                                <div class="w-9 h-9 rounded-xl bg-navy-900 text-white flex items-center justify-center shrink-0">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="scale" aria-hidden="true" class="lucide lucide-scale w-4 h-4 text-teal-400"><path d="M12 3v18"></path><path d="m19 8 3 8a5 5 0 0 1-6 0zV7"></path><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1"></path><path d="m5 8 3 8a5 5 0 0 1-6 0zV7"></path><path d="M7 21h10"></path></svg>
+                                </div>
+                                <div>
+                                    <div data-editable="true" data-key="pillar2Title" class="text-sm font-semibold text-navy-900">Ethical Patient Advocacy</div>
+                                    <div data-editable="true" data-key="pillar2Desc" class="text-xs text-slate-600">Autonomy, informed consent &amp; compassion</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
+                                <div class="w-9 h-9 rounded-xl bg-navy-900 text-white flex items-center justify-center shrink-0">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="shield-check" aria-hidden="true" class="lucide lucide-shield-check w-4 h-4 text-teal-400"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                                </div>
+                                <div>
+                                    <div data-editable="true" data-key="pillar3Title" class="text-sm font-semibold text-navy-900">Equipment &amp; Systems Reliability</div>
+                                    <div data-editable="true" data-key="pillar3Desc" class="text-xs text-slate-600">Hardware QA discipline applied to patient safety</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 space-y-5 text-slate-800 text-base leading-relaxed">
+                        <p data-editable="true" data-key="aboutPara1">
+                            <strong class="text-navy-900 font-semibold">What I do:</strong> I am a Nursing and Health Sciences student at <strong class="text-navy-900 font-semibold">Dominican University</strong> in River Forest, Illinois, building a clinical foundation grounded in <span class="text-navy-900 font-medium">Human Anatomy &amp; Physiology</span>, <span class="text-navy-900 font-medium">Chemistry &amp; Lab</span>, <span class="text-navy-900 font-medium">Lifespan Psychology</span>, and <span class="text-navy-900 font-medium">Healthcare Ethics</span>. Before entering nursing school, I earned my <strong class="text-navy-900 font-semibold">Associate degree from DeVry University in 2024</strong>, where I developed strong habits in analytical documentation and structured problem-solving.
+                        </p>
+                        <p data-editable="true" data-key="aboutPara2">
+                            <strong class="text-navy-900 font-semibold">Who I do it for:</strong> I am preparing to serve patients, families, and interdisciplinary healthcare teams who depend on calm, observant, and trustworthy bedside clinicians. From May 2023 to April 2025, I worked as an <strong class="text-navy-900 font-semibold">Electronics Bench Technician at Telezygology, Inc.</strong> in Des Plaines, IL, testing touchscreens, industrial PCs, power supplies, UPS battery backups, and electronic access locks. Catching subtle hardware faults before they caused system failures taught me that quiet, methodical verification protects the people relying on critical systems every day.
+                        </p>
+                        <p data-editable="true" data-key="aboutPara3"><br></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REQUIRED PART 3: WORK (Academic Artifacts + Add/Edit/Delete Controls in Edit Mode) -->
+        <section id="work" class="py-16 md:py-24 bg-slate-50 border-b border-slate-200">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Section Header -->
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                    <div class="max-w-3xl">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-navy-900 text-white text-xs font-semibold mb-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="shield-check" aria-hidden="true" class="lucide lucide-shield-check w-3.5 h-3.5 text-teal-400"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                            <span>03 • Selected Academic Work &amp; Proof</span>
+                        </div>
+                        <h2 data-editable="true" data-key="workHeading" class="font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-navy-900">
+                            Academic Artifacts &amp; Clinical Foundations
+                        </h2>
+                        <p data-editable="true" data-key="workSubtext" class="mt-3 text-slate-700 text-base leading-relaxed">
+                            Each artifact below outlines <strong>what it is</strong>, <strong>what I did</strong>, and <strong>what skill or keyword it proves</strong>. Inspect the privacy-safe excerpts or open linked documents directly.
+                        </p>
+                    </div>
+
+                    <!-- Add New Artifact Button (Visible in Edit Mode) -->
+                    <button id="add-artifact-btn" type="button" class="edit-only items-center gap-2 px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold shadow-sm transition-colors shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="plus-circle" aria-hidden="true" class="lucide lucide-plus-circle w-4 h-4"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path><path d="M12 8v8"></path></svg>
+                        <span>Add Academic Artifact</span>
+                    </button>
+                </div>
+
+                <!-- Interactive Filter Tabs -->
+                <div id="filter-tabs-container" class="flex flex-wrap items-center gap-2 mb-8" role="tablist" aria-label="Filter academic artifacts by discipline">
+                    <button data-filter="all" class="filter-btn active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-colors bg-white text-slate-700 border border-slate-300">
+                        All Artifacts (<span id="filter-all-count">1</span>)
+                    </button>
+                    <button data-filter="ethics" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-colors bg-white text-slate-700 hover:text-navy-900 border border-slate-300">
+                        Healthcare Ethics
+                    </button>
+                    <button data-filter="anatomy" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-colors bg-white text-slate-700 hover:text-navy-900 border border-slate-300">
+                        Anatomy &amp; Physiology
+                    </button>
+                    <button data-filter="psychology" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-colors bg-white text-slate-700 hover:text-navy-900 border border-slate-300">
+                        Lifespan Psychology
+                    </button>
+                    <button data-filter="chemistry" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-colors hover:text-navy-900 bg-navy-900 text-white shadow-xs">
+                        Chemistry &amp; Lab
+                    </button>
+                </div>
+
+                <!-- Artifacts Grid -->
+                <div id="artifacts-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <article class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200 shadow-xs hover:border-teal-600 transition-colors flex flex-col justify-between group relative">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-lg bg-teal-50 text-teal-800 border border-teal-200 text-xs font-semibold">
+                                Chemistry &amp; Lab
+                            </span>
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs text-slate-600 font-medium">Quantitative Analytical Chemistry Lab Report</span>
+                                <!-- Edit & Delete Buttons (Visible in Edit Mode) -->
+                                <button type="button" onclick="openArtifactEditor('chem-titration')" title="Edit Artifact" class="edit-only p-1.5 rounded-lg bg-teal-50 hover:bg-teal-100 text-teal-700 border border-teal-200">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pencil" aria-hidden="true" class="lucide lucide-pencil w-3.5 h-3.5"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path><path d="m15 5 4 4"></path></svg>
+                                </button>
+                                <button type="button" onclick="deleteArtifact('chem-titration')" title="Delete Artifact" class="edit-only p-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trash-2" aria-hidden="true" class="lucide lucide-trash-2 w-3.5 h-3.5"><path d="M10 11v6"></path><path d="M14 11v6"></path><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"></path><path d="M3 6h18"></path><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h3 class="font-display font-bold text-lg sm:text-xl text-navy-900 group-hover:text-teal-700 transition-colors leading-snug mb-4">
+                            Buffer Capacity, Henderson-Hasselbalch Modeling &amp; Acid-Base Titration
+                        </h3>
+
+                        <!-- Step 2 Required 3-Part Breakdown -->
+                        <div class="space-y-2.5 text-sm text-slate-700 leading-relaxed mb-5">
+                            <p><strong class="text-navy-900 font-semibold">What it is:</strong> An analytical chemistry lab investigation measuring weak acid–conjugate base buffer capacity to model physiological blood pH homeostasis.</p>
+                            <p><strong class="text-navy-900 font-semibold">What I did:</strong> I performed triplicate volumetric titrations with standardized NaOH, calculated molarity and pKa equivalence points via dimensional analysis, and verified precision within a 1.2% relative standard deviation.</p>
+                            <p><strong class="text-teal-800 font-semibold">What it shows:</strong> Proves Quantitative Analysis, Diagnostic Precision, and Medication Dosage Calculation Readiness.</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
+                        <span class="text-xs text-slate-600 font-medium">General &amp; Health Sciences Chemistry • Dominican University</span>
+                        <div class="flex items-center gap-2">
+                            
+                            <button type="button" onclick="openArtifactModal('chem-titration')" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-navy-900 hover:bg-teal-600 text-white text-xs font-semibold transition-colors shrink-0">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" aria-hidden="true" class="lucide lucide-file-text w-3.5 h-3.5"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+                                <span>Inspect Chemistry Buffer &amp; Titration Report</span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            </div>
+        </section>
+
+        <!-- GOING FURTHER: SKILLS & KEYWORDS MATRIX -->
+        <section id="skills" class="py-16 md:py-24 bg-white border-b border-slate-200">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-12">
+                    <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Skills &amp; Keywords</span>
+                    <h2 data-editable="true" data-key="skillsHeading" class="font-display text-2xl sm:text-3xl font-bold text-navy-900 mt-1">
+                        Core Keywords &amp; Verified Proof Pointers
+                    </h2>
+                    <p data-editable="true" data-key="skillsSubtext" class="text-slate-700 text-sm sm:text-base mt-2">
+                        Select any keyword below to inspect the specific academic artifact or clinical experience that proves it in practice.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <!-- Keyword 1 -->
+                    <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 text-navy-900 font-display font-bold text-base mb-1.5">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="scale" aria-hidden="true" class="lucide lucide-scale w-4 h-4 text-teal-700"><path d="M12 3v18"></path><path d="m19 8 3 8a5 5 0 0 1-6 0zV7"></path><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1"></path><path d="m5 8 3 8a5 5 0 0 1-6 0zV7"></path><path d="M7 21h10"></path></svg>
+                                <span data-editable="true" data-key="kw1Title">Ethical Advocacy</span>
+                            </div>
+                            <p data-editable="true" data-key="kw1Desc" class="text-xs text-slate-600 leading-relaxed mb-4">
+                                Balancing patient autonomy, informed consent, and beneficence using the ANA Code of Ethics.
+                            </p>
+                        </div>
+                        <button onclick="openArtifactModal('ethics-case')" class="inline-flex items-center gap-1.5 text-xs font-semibold text-teal-700 hover:text-teal-800 underline underline-offset-4 text-left">
+                            <span>Proof: Read Healthcare Ethics Case Analysis</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" aria-hidden="true" class="lucide lucide-arrow-right w-3.5 h-3.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                        </button>
+                    </div>
+
+                    <!-- Keyword 2 -->
+                    <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 text-navy-900 font-display font-bold text-base mb-1.5">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="activity" aria-hidden="true" class="lucide lucide-activity w-4 h-4 text-teal-700"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"></path></svg>
+                                <span data-editable="true" data-key="kw2Title">Evidence-Based Care</span>
+                            </div>
+                            <p data-editable="true" data-key="kw2Desc" class="text-xs text-slate-600 leading-relaxed mb-4">
+                                Connecting cellular physiology and electrolyte gradients directly to bedside patient monitoring.
+                            </p>
+                        </div>
+                        <button onclick="openArtifactModal('anatomy-lab')" class="inline-flex items-center gap-1.5 text-xs font-semibold text-teal-700 hover:text-teal-800 underline underline-offset-4 text-left">
+                            <span>Proof: Inspect Anatomy &amp; Physiology Lab Report</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" aria-hidden="true" class="lucide lucide-arrow-right w-3.5 h-3.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                        </button>
+                    </div>
+
+                    <!-- Keyword 3 -->
+                    <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 text-navy-900 font-display font-bold text-base mb-1.5">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="heart-handshake" aria-hidden="true" class="lucide lucide-heart-handshake w-4 h-4 text-teal-700"><path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762"></path></svg>
+                                <span data-editable="true" data-key="kw3Title">Patient-Centered Communication</span>
+                            </div>
+                            <p data-editable="true" data-key="kw3Desc" class="text-xs text-slate-600 leading-relaxed mb-4">
+                                Adapting patient education to developmental stages to reduce anxiety and build health literacy.
+                            </p>
+                        </div>
+                        <button onclick="openArtifactModal('psych-lifespan')" class="inline-flex items-center gap-1.5 text-xs font-semibold text-teal-700 hover:text-teal-800 underline underline-offset-4 text-left">
+                            <span>Proof: Review Lifespan Psychology Care Brief</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" aria-hidden="true" class="lucide lucide-arrow-right w-3.5 h-3.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                        </button>
+                    </div>
+
+                    <!-- Keyword 4 -->
+                    <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 text-navy-900 font-display font-bold text-base mb-1.5">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="flask-conical" aria-hidden="true" class="lucide lucide-flask-conical w-4 h-4 text-teal-700"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"></path><path d="M6.453 15h11.094"></path><path d="M8.5 2h7"></path></svg>
+                                <span data-editable="true" data-key="kw4Title">Quantitative Analysis</span>
+                            </div>
+                            <p data-editable="true" data-key="kw4Desc" class="text-xs text-slate-600 leading-relaxed mb-4">
+                                Dimensional analysis, buffer equilibrium modeling, and error control for safe medication math.
+                            </p>
+                        </div>
+                        <button onclick="openArtifactModal('chem-titration')" class="inline-flex items-center gap-1.5 text-xs font-semibold text-teal-700 hover:text-teal-800 underline underline-offset-4 text-left">
+                            <span>Proof: Inspect Chemistry Buffer &amp; Titration Report</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" aria-hidden="true" class="lucide lucide-arrow-right w-3.5 h-3.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                        </button>
+                    </div>
+
+                    <!-- Keyword 5 -->
+                    <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 text-navy-900 font-display font-bold text-base mb-1.5">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cpu" aria-hidden="true" class="lucide lucide-cpu w-4 h-4 text-teal-700"><path d="M12 20v2"></path><path d="M12 2v2"></path><path d="M17 20v2"></path><path d="M17 2v2"></path><path d="M2 12h2"></path><path d="M2 17h2"></path><path d="M2 7h2"></path><path d="M20 12h2"></path><path d="M20 17h2"></path><path d="M20 7h2"></path><path d="M7 20v2"></path><path d="M7 2v2"></path><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="8" y="8" width="8" height="8" rx="1"></rect></svg>
+                                <span data-editable="true" data-key="kw5Title">Diagnostic Precision</span>
+                            </div>
+                            <p data-editable="true" data-key="kw5Desc" class="text-xs text-slate-600 leading-relaxed mb-4">
+                                Systematic fault isolation and quality assurance across 2 years at Telezygology, Inc.
+                            </p>
+                        </div>
+                        <a href="#resume" class="inline-flex items-center gap-1.5 text-xs font-semibold text-teal-700 hover:text-teal-800 underline underline-offset-4 text-left">
+                            <span>Proof: View Telezygology Bench Technician Record</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" aria-hidden="true" class="lucide lucide-arrow-right w-3.5 h-3.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                        </a>
+                    </div>
+
+                    <!-- Keyword 6 -->
+                    <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 text-navy-900 font-display font-bold text-base mb-1.5">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-spreadsheet" aria-hidden="true" class="lucide lucide-file-spreadsheet w-4 h-4 text-teal-700"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M8 13h2"></path><path d="M14 13h2"></path><path d="M8 17h2"></path><path d="M14 17h2"></path></svg>
+                                <span data-editable="true" data-key="kw6Title">Digital Fluency &amp; Documentation</span>
+                            </div>
+                            <p data-editable="true" data-key="kw6Desc" class="text-xs text-slate-600 leading-relaxed mb-4">
+                                Structured reporting, APA synthesis, and technical literacy backed by a DeVry Associate degree.
+                            </p>
+                        </div>
+                        <a href="#resume" class="inline-flex items-center gap-1.5 text-xs font-semibold text-teal-700 hover:text-teal-800 underline underline-offset-4 text-left">
+                            <span>Proof: View DeVry Degree &amp; Clinical Credentials</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" aria-hidden="true" class="lucide lucide-arrow-right w-3.5 h-3.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REQUIRED PART 4: RÉSUMÉ (Inline Editable + Print/PDF Export) -->
+        <section id="resume" class="py-16 md:py-24 bg-slate-50 border-b border-slate-200">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-teal-700">04 • Curriculum Vitae / Résumé</span>
+                        <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy-900 mt-1">
+                            Official Résumé (Hire Dominican Aligned)
+                        </h2>
+                        <p class="text-slate-700 text-sm sm:text-base mt-1.5">
+                            Embedded directly for immediate recruiter review, or save/print as a clean single-page PDF.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2.5">
+                        <button id="print-resume-btn" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-semibold shadow-xs transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="printer" aria-hidden="true" class="lucide lucide-printer w-4 h-4 text-teal-400"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></svg>
+                            <span>Save / Print Résumé as PDF</span>
+                        </button>
+                        <button id="copy-resume-btn" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-navy-900 text-xs font-semibold border border-slate-300 transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="copy" aria-hidden="true" class="lucide lucide-copy w-4 h-4 text-teal-700"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>
+                            <span>Copy Plain-Text Résumé</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Embedded Document Sheet (Privacy-Safe: No Home Street Address or Phone Number) -->
+                <div id="printable-resume" class="bg-white rounded-3xl border border-slate-300 shadow-md p-6 sm:p-10 space-y-8">
+                    <!-- Résumé Header -->
+                    <div class="border-b-2 border-navy-900 pb-5 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                        <div>
+                            <h3 data-editable="true" data-key="resName" class="font-display text-2xl sm:text-3xl font-extrabold text-navy-900 tracking-tight">
+                                AYDIN ALEXANDER KAZIM
+                            </h3>
+                            <p data-editable="true" data-key="resHeadline" class="text-sm font-semibold text-teal-700 mt-1">
+                                Nursing &amp; Health Sciences Student | Analytical Problem-Solver &amp; Patient Care Advocate
+                            </p>
+                        </div>
+                        <div class="text-xs text-slate-700 sm:text-right space-y-1">
+                            <div data-editable="true" data-key="resLocation">River Forest / Chicagoland, IL</div>
+                            <div>
+                                <a href="mailto:aydinkazim139@gmail.com" data-editable="true" data-key="resEmail" class="font-semibold text-navy-900 hover:text-teal-700 underline">aydinkazim139@gmail.com</a>
+                            </div>
+                            <div>
+                                <a href="https://www.linkedin.com/in/aydin-kazim-b24473386/" target="_blank" rel="noopener noreferrer" class="text-teal-700 hover:underline font-medium">linkedin.com/in/aydin-kazim-b24473386</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education Block -->
+                    <div>
+                        <h4 class="font-display text-xs font-bold uppercase tracking-widest text-navy-900 border-b border-slate-200 pb-1.5 mb-4">
+                            Education
+                        </h4>
+                        <div class="space-y-4">
+                            <div class="flex flex-col sm:flex-row sm:justify-between gap-1">
+                                <div>
+                                    <div data-editable="true" data-key="resEdu1School" class="font-bold text-navy-900 text-base">Dominican University — River Forest, IL</div>
+                                    <div data-editable="true" data-key="resEdu1Degree" class="text-sm font-medium text-slate-800">Bachelor of Science in Nursing (B.S.N.) / Nursing &amp; Health Sciences Track</div>
+                                    <p data-editable="true" data-key="resEdu1Courses" class="text-xs sm:text-sm text-slate-700 mt-1">
+                                        <strong>Relevant Coursework:</strong> Human Anatomy &amp; Physiology, General &amp; Health Sciences Chemistry with Lab, Lifespan Developmental Psychology, Healthcare Ethics.
+                                    </p>
+                                </div>
+                                <div data-editable="true" data-key="resEdu1Dates" class="text-xs font-semibold text-teal-700 shrink-0">2025 – Present</div>
+                            </div>
+
+                            <div class="flex flex-col sm:flex-row sm:justify-between gap-1 pt-2">
+                                <div>
+                                    <div data-editable="true" data-key="resEdu2School" class="font-bold text-navy-900 text-base">DeVry University — Illinois</div>
+                                    <div data-editable="true" data-key="resEdu2Degree" class="text-sm font-medium text-slate-800">Associate Degree</div>
+                                    <p data-editable="true" data-key="resEdu2Desc" class="text-xs sm:text-sm text-slate-700 mt-1">
+                                        Built structured analytical problem-solving, digital documentation workflows, spreadsheet modeling, and collaborative project execution skills.
+                                    </p>
+                                </div>
+                                <div data-editable="true" data-key="resEdu2Dates" class="text-xs font-semibold text-slate-600 shrink-0">Completed 2024</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Block -->
+                    <div>
+                        <h4 class="font-display text-xs font-bold uppercase tracking-widest text-navy-900 border-b border-slate-200 pb-1.5 mb-4">
+                            Technical &amp; Operational Experience
+                        </h4>
+                        <div>
+                            <div class="flex flex-col sm:flex-row sm:justify-between gap-1 mb-2">
+                                <div>
+                                    <div data-editable="true" data-key="resExp1Role" class="font-bold text-navy-900 text-base">Electronics Bench Technician</div>
+                                    <div data-editable="true" data-key="resExp1Company" class="text-sm font-semibold text-teal-700">Telezygology, Inc. — Des Plaines, IL</div>
+                                </div>
+                                <div data-editable="true" data-key="resExp1Dates" class="text-xs font-semibold text-slate-700 shrink-0">May 2023 – April 2025</div>
+                            </div>
+                            <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-800 leading-relaxed">
+                                <li data-editable="true" data-key="resExp1Bullet1">Executed systematic bench-level diagnostics, functional testing, and quality assurance verification across touchscreens, industrial PCs, power supplies, UPS battery backups, and electronic digital access locks.</li>
+                                <li data-editable="true" data-key="resExp1Bullet2">Isolated electrical and hardware faults using structured troubleshooting protocols, documenting test results accurately to prevent field failures.</li>
+                                <li data-editable="true" data-key="resExp1Bullet3">Maintained organized component inventory and warehouse staging workflows—reinforcing equipment readiness and safety verification habits transferable to clinical care settings.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Certifications & Core Skills Block -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-1">
+                        <div>
+                            <h4 class="font-display text-xs font-bold uppercase tracking-widest text-navy-900 border-b border-slate-200 pb-1.5 mb-3">
+                                Certifications
+                            </h4>
+                            <ul class="space-y-1.5 text-xs sm:text-sm text-slate-800">
+                                <li class="flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="badge-check" aria-hidden="true" class="lucide lucide-badge-check w-4 h-4 text-teal-700 shrink-0"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76"></path><path d="m16 9-5.5 5.5L8 12"></path></svg>
+                                    <span data-editable="true" data-key="resCert1"><strong>none</strong></span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-display text-xs font-bold uppercase tracking-widest text-navy-900 border-b border-slate-200 pb-1.5 mb-3">
+                                Core Competencies
+                            </h4>
+                            <p data-editable="true" data-key="resSkills" class="text-xs sm:text-sm text-slate-800 leading-relaxed">
+                                Patient-Centered Communication • Bioethical Analysis • Physiological &amp; Lab Interpretation • Quality Assurance &amp; Safety Verification • Hardware &amp; Equipment Diagnostics • Microsoft 365 &amp; APA Documentation
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REQUIRED PART 5: CONTACT -->
+        <section id="contact" class="py-16 md:py-24 bg-navy-900 text-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+                    <!-- Left: Recruiter Connections -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <span class="text-xs font-bold uppercase tracking-widest text-teal-400">05 • Contact &amp; Connections</span>
+                        <h2 data-editable="true" data-key="contactHeading" class="font-display text-2xl sm:text-3xl font-bold text-white leading-tight">
+                            Connect with Aydin Alexander Kazim
+                        </h2>
+                        <p data-editable="true" data-key="contactSubtext" class="text-slate-200 text-sm sm:text-base leading-relaxed">
+                            View my synchronized career profiles on LinkedIn and Hire Dominican, or email me directly regarding nurse externships, patient care roles, or clinical opportunities.
+                        </p>
+
+                        <!-- Direct Platform Cards -->
+                        <div class="space-y-3 pt-2">
+                            <a href="https://www.linkedin.com/in/aydin-kazim-b24473386/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-navy-800 hover:bg-navy-700 border border-navy-700 transition-colors group">
+                                <div class="flex items-center gap-3.5">
+                                    <div class="w-10 h-10 rounded-xl bg-teal-600 text-white flex items-center justify-center shrink-0">
+                                        <i data-lucide="linkedin" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <div class="font-semibold text-white text-sm">LinkedIn Profile</div>
+                                        <div class="text-xs text-slate-300">linkedin.com/in/aydin-kazim-b24473386</div>
+                                    </div>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right w-4 h-4 text-slate-300 group-hover:text-teal-400 transition-colors"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                            </a>
+
+                            <a href="https://dom.joinhandshake.com" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-navy-800 hover:bg-navy-700 border border-navy-700 transition-colors group">
+                                <div class="flex items-center gap-3.5">
+                                    <div class="w-10 h-10 rounded-xl bg-teal-600 text-white flex items-center justify-center shrink-0">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="graduation-cap" aria-hidden="true" class="lucide lucide-graduation-cap w-5 h-5"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg>
+                                    </div>
+                                    <div>
+                                        <div class="font-semibold text-white text-sm">Hire Dominican (Handshake)</div>
+                                        <div class="text-xs text-slate-300">Dominican University Career Portal</div>
+                                    </div>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right w-4 h-4 text-slate-300 group-hover:text-teal-400 transition-colors"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                            </a>
+
+                            <div class="flex items-center justify-between p-4 rounded-2xl bg-navy-800 border border-navy-700">
+                                <a href="mailto:aydinkazim139@gmail.com" class="flex items-center gap-3.5 group">
+                                    <div class="w-10 h-10 rounded-xl bg-navy-700 text-teal-400 flex items-center justify-center shrink-0">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="mail" aria-hidden="true" class="lucide lucide-mail w-5 h-5"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+                                    </div>
+                                    <div>
+                                        <div class="font-semibold text-white text-sm group-hover:text-teal-300 transition-colors">Email Aydin Directly</div>
+                                        <div class="text-xs text-slate-300">aydinkazim139@gmail.com</div>
+                                    </div>
+                                </a>
+                                <button id="copy-email-btn" type="button" aria-label="Copy Email Address" class="px-3 py-1.5 rounded-lg bg-navy-700 hover:bg-teal-600 text-xs font-semibold text-white transition-colors">
+                                    Copy
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Interactive Recruiter Message Form -->
+                    <div class="lg:col-span-7">
+                        <form id="recruiter-form" class="bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-xl space-y-5">
+                            <div class="border-b border-slate-200 pb-4">
+                                <h3 class="font-display font-bold text-xl text-navy-900">Send a Direct Message</h3>
+                                <p class="text-xs text-slate-600 mt-1">Have questions about my coursework artifacts, CPR certification, or clinical availability? Reach out below.</p>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="sender-name" class="block text-xs font-semibold text-navy-900 mb-1.5">Your Name *</label>
+                                    <input type="text" id="sender-name" required="" placeholder="Enter your full name" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:bg-white transition-colors">
+                                </div>
+                                <div>
+                                    <label for="sender-org" class="block text-xs font-semibold text-navy-900 mb-1.5">Organization / Hospital *</label>
+                                    <input type="text" id="sender-org" required="" placeholder="Hospital, clinic, or university" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:bg-white transition-colors">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="sender-email" class="block text-xs font-semibold text-navy-900 mb-1.5">Email Address *</label>
+                                    <input type="email" id="sender-email" required="" placeholder="you@organization.org" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:bg-white transition-colors">
+                                </div>
+                                <div>
+                                    <label for="inquiry-topic" class="block text-xs font-semibold text-navy-900 mb-1.5">Inquiry Topic</label>
+                                    <select id="inquiry-topic" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:bg-white transition-colors">
+                                        <option value="Nurse Externship / Clinical Role">Nurse Externship / Clinical Role</option>
+                                        <option value="Patient Care Tech Opportunity">Patient Care Tech Opportunity</option>
+                                        <option value="Academic Artifact Request">Academic Artifact Request</option>
+                                        <option value="Professional Networking">Professional Networking</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="sender-message" class="block text-xs font-semibold text-navy-900 mb-1.5">Message *</label>
+                                <textarea id="sender-message" rows="4" required="" placeholder="Write your message regarding clinical opportunities or coursework artifacts..." class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:bg-white transition-colors"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold text-sm shadow-sm transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="send" aria-hidden="true" class="lucide lucide-send w-4 h-4"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"></path><path d="M20.7 3.3 9.34 14.66"></path></svg>
+                                <span>Send Message to Aydin Alexander Kazim</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-navy-950 text-slate-300 py-8 px-4 border-t border-navy-800 text-xs">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div>
+                <span class="text-white font-semibold">Aydin Alexander Kazim</span> • Nursing &amp; Health Sciences Portfolio • Dominican University
+            </div>
+            <div class="flex flex-wrap items-center gap-4">
+                <a href="#home" class="hover:text-white transition-colors">Home</a>
+                <a href="#about" class="hover:text-white transition-colors">About</a>
+                <a href="#work" class="hover:text-white transition-colors">Work</a>
+                <a href="#resume" class="hover:text-white transition-colors">Résumé</a>
+                <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL 1: Interactive Artifact Proof Preview Modal -->
+    <div id="artifact-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-navy-950/75 backdrop-blur-xs overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="bg-white rounded-3xl max-w-3xl w-full shadow-2xl border border-slate-200 overflow-hidden my-auto">
+            <div class="bg-navy-900 text-white px-6 py-5 flex items-start justify-between gap-4">
+                <div>
+                    <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                        <span id="modal-category-badge" class="px-2.5 py-0.5 rounded-md bg-teal-600/30 border border-teal-400/40 text-teal-200 text-xs font-semibold"></span>
+                        <span id="modal-course" class="text-xs text-slate-300 font-medium"></span>
+                    </div>
+                    <h3 id="modal-title" class="font-display font-bold text-lg sm:text-xl text-white leading-snug"></h3>
+                </div>
+                <button id="close-modal-btn" type="button" aria-label="Close Artifact Preview" class="p-2 rounded-xl bg-navy-800 hover:bg-navy-700 text-slate-200 hover:text-white transition-colors shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" aria-hidden="true" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+                </button>
+            </div>
+
+            <div class="p-6 sm:p-8 space-y-6 max-h-[75vh] overflow-y-auto">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Artifact Format</div>
+                        <div id="modal-format" class="text-sm font-semibold text-navy-900"></div>
+                    </div>
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Keyword &amp; Clinical Proof</div>
+                        <div id="modal-clinical-link" class="text-sm font-semibold text-teal-700"></div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs font-bold uppercase tracking-wider text-navy-900 flex items-center gap-1.5">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" aria-hidden="true" class="lucide lucide-file-text w-4 h-4 text-teal-700"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+                            Privacy-Safe Work Excerpt &amp; Methodology
+                        </span>
+                        <span class="text-xs text-slate-600">Dominican University</span>
+                    </div>
+                    <div id="modal-excerpt" class="bg-slate-50 border border-slate-200 rounded-2xl p-5 text-sm text-slate-800 leading-relaxed space-y-3">
+                    </div>
+                </div>
+
+                <div>
+                    <div class="text-xs font-bold uppercase tracking-wider text-navy-900 mb-2.5">Week 11 Keywords &amp; Skills Demonstrated</div>
+                    <div id="modal-skills" class="flex flex-wrap gap-2">
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-50 px-6 py-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
+                <span class="text-xs text-slate-600">Link your Google Drive / Docs file in Edit Mode or request a copy.</span>
+                <div class="flex flex-wrap items-center gap-2.5 w-full sm:w-auto justify-end">
+                    <a id="modal-external-link-btn" href="#" target="_blank" rel="noopener noreferrer" class="hidden inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-semibold transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="external-link" aria-hidden="true" class="lucide lucide-external-link w-3.5 h-3.5 text-teal-400"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>
+                        <span>Open Linked Document</span>
+                    </a>
+                    <button id="request-full-doc-btn" type="button" class="px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold transition-colors">
+                        Request Full Redacted Copy
+                    </button>
+                    <button id="close-modal-footer-btn" type="button" class="px-4 py-2 rounded-xl bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 text-xs font-semibold transition-colors">
+                        Close Preview
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: Add / Edit Academic Artifact Editor Modal -->
+    <div id="artifact-editor-modal" class="fixed inset-0 z-50 items-center justify-center p-4 sm:p-6 bg-navy-950/75 backdrop-blur-xs overflow-y-auto hidden" role="dialog" aria-modal="true" aria-labelledby="art-editor-heading">
+        <form id="artifact-editor-form" class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden my-auto">
+            <div class="bg-navy-900 text-white px-6 py-4 flex items-center justify-between">
+                <h3 id="art-editor-heading" class="font-display font-bold text-lg">Edit Academic Artifact</h3>
+                <button type="button" id="close-art-editor-btn" class="p-1.5 rounded-lg bg-navy-800 hover:bg-navy-700 text-slate-300 hover:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" aria-hidden="true" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+                </button>
+            </div>
+
+            <div class="p-6 space-y-4 max-h-[75vh] overflow-y-auto text-sm">
+                <input type="hidden" id="edit-art-id" value="chem-titration">
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="edit-art-category" class="block text-xs font-semibold text-navy-900 mb-1">Discipline Category *</label>
+                        <select id="edit-art-category" required="" class="w-full px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-300 text-sm">
+                            <option value="ethics">Healthcare Ethics</option>
+                            <option value="anatomy">Anatomy &amp; Physiology</option>
+                            <option value="psychology">Lifespan Psychology</option>
+                            <option value="chemistry">Chemistry &amp; Lab</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="edit-art-course" class="block text-xs font-semibold text-navy-900 mb-1">Course &amp; University *</label>
+                        <input type="text" id="edit-art-course" required="" placeholder="e.g., Healthcare Ethics • Dominican University" class="w-full px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-300 text-sm">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="edit-art-title" class="block text-xs font-semibold text-navy-900 mb-1">Artifact Title *</label>
+                        <input type="text" id="edit-art-title" required="" placeholder="Project or paper title" class="w-full px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-300 text-sm">
+                    </div>
+                    <div>
+                        <label for="edit-art-format" class="block text-xs font-semibold text-navy-900 mb-1">Document Format *</label>
+                        <input type="text" id="edit-art-format" required="" placeholder="e.g., Lab Report, Slide Deck, Case Paper" class="w-full px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-300 text-sm">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="edit-art-what" class="block text-xs font-semibold text-navy-900 mb-1">1. What it is (Project, course &amp; problem addressed) *</label>
+                    <textarea id="edit-art-what" rows="2" required="" class="w-full px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-300 text-sm"></textarea>
+                </div>
+
+                <div>
+                    <label for="edit-art-did" class="block text-xs font-semibold text-navy-900 mb-1">2. What I did (Your specific contribution) *</label>
+                    <textarea id="edit-art-did" rows="2" required="" class="w-full px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-300 text-sm"></textarea>
+                </div>
+
+                <div>
+                    <label for="edit-art-shows" class="block text-xs font-semibold text-navy-900 mb-1">3. What it shows (Skills &amp; Week 11 keywords proven) *</label>
+                    <textarea id="edit-art-shows" rows="2" required="" class="w-full px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-300 text-sm"></textarea>
+                </div>
+
+                <div>
+                    <label for="edit-art-url" class="block text-xs font-semibold text-navy-900 mb-1">Google Drive / Google Docs / External Share Link (Optional)</label>
+                    <input type="url" id="edit-art-url" placeholder="https://docs.google.com/document/d/... (Set to 'Anyone with link can view')" class="w-full px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-300 text-sm">
+                    <p class="text-[11px] text-slate-500 mt-1">Make sure sharing is set to "Anyone with the link can view" and grades/comments are removed.</p>
+                </div>
+
+                <div>
+                    <label for="edit-art-excerpt" class="block text-xs font-semibold text-navy-900 mb-1">Privacy-Safe Excerpt / Methodology Summary (Shown in Preview Modal)</label>
+                    <textarea id="edit-art-excerpt" rows="3" placeholder="Paste key paragraphs or methodology summary here..." class="w-full px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-300 text-sm"></textarea>
+                </div>
+            </div>
+
+            <div class="bg-slate-50 px-6 py-4 border-t border-slate-200 flex items-center justify-end gap-2.5">
+                <button type="button" id="cancel-art-editor-btn" class="px-4 py-2 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 text-xs font-semibold">
+                    Cancel
+                </button>
+                <button type="submit" class="px-5 py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold shadow-xs">
+                    Save Artifact
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <!-- MODAL 3: Headshot Upload / Image URL Modal -->
+    <div id="headshot-modal" class="fixed inset-0 z-50 items-center justify-center p-4 bg-navy-950/75 backdrop-blur-xs hidden" role="dialog" aria-modal="true" aria-labelledby="headshot-modal-heading">
+        <div class="bg-white rounded-3xl max-w-md w-full shadow-2xl border border-slate-200 overflow-hidden">
+            <div class="bg-navy-900 text-white px-6 py-4 flex items-center justify-between">
+                <h3 id="headshot-modal-heading" class="font-display font-bold text-base">Update Week 11 Headshot</h3>
+                <button type="button" id="close-headshot-modal-btn" class="p-1.5 rounded-lg bg-navy-800 hover:bg-navy-700 text-slate-300 hover:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" aria-hidden="true" class="lucide lucide-x w-4 h-4"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+                </button>
+            </div>
+            <div class="p-6 space-y-5 text-sm">
+                <div>
+                    <label for="headshot-file-input" class="block text-xs font-semibold text-navy-900 mb-2">Upload Photo from Computer (JPG / PNG / WebP)</label>
+                    <input type="file" id="headshot-file-input" accept="image/*" class="w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-teal-50 file:text-teal-700 hover:file:bg-teal-100">
+                    <p class="text-[11px] text-slate-500 mt-1">Automatically compressed and embedded directly so it works offline and in exported HTML.</p>
+                </div>
+
+                <div class="relative flex py-1 items-center">
+                    <div class="grow border-t border-slate-200"></div>
+                    <span class="shrink mx-3 text-xs text-slate-400 uppercase font-semibold">Or paste URL</span>
+                    <div class="grow border-t border-slate-200"></div>
+                </div>
+
+                <div>
+                    <label for="headshot-url-input" class="block text-xs font-semibold text-navy-900 mb-1.5">Direct Image URL</label>
+                    <div class="flex gap-2">
+                        <input type="url" id="headshot-url-input" placeholder="https://..." class="grow px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-300 text-xs">
+                        <button type="button" id="apply-headshot-url-btn" class="px-4 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-semibold">
+                            Apply
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification Box (Replaces alert()) -->
+    <div id="toast-box" class="no-print fixed bottom-5 right-5 z-50 max-w-sm bg-navy-900 text-white px-4 py-3.5 rounded-2xl shadow-xl border border-navy-700 flex items-start gap-3 hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check-circle-2" aria-hidden="true" class="lucide lucide-check-circle-2 w-5 h-5 text-teal-400 shrink-0 mt-0.5"><circle cx="12" cy="12" r="10"></circle><path d="m16 9-5.5 5.5L8 12"></path></svg>
+        <div class="text-xs sm:text-sm leading-snug" id="toast-message">Exported updated standalone HTML file (aydin_alexander_kazim_portfolio.html).</div>
+    </div>
+
+    <!-- Application & Live Studio Logic -->
+    <script>
+        const STORAGE_KEY_TEXT = 'aydin_portfolio_text_v1';
+        const STORAGE_KEY_ARTIFACTS = 'aydin_portfolio_artifacts_v1';
+        const STORAGE_KEY_HEADSHOT = 'aydin_portfolio_headshot_v1';
+
+        const categoryLabels = {
+            ethics: 'Healthcare Ethics',
+            anatomy: 'Anatomy & Physiology',
+            psychology: 'Lifespan Psychology',
+            chemistry: 'Chemistry & Lab'
+        };
+
+        // Default Academic Artifacts Database
+        const defaultAcademicArtifacts = [
+    {
+        "id": "chem-titration",
+        "category": "chemistry",
+        "course": "General & Health Sciences Chemistry • Dominican University",
+        "title": "Buffer Capacity, Henderson-Hasselbalch Modeling & Acid-Base Titration",
+        "format": "Quantitative Analytical Chemistry Lab Report",
+        "whatItIs": "An analytical chemistry lab investigation measuring weak acid–conjugate base buffer capacity to model physiological blood pH homeostasis.",
+        "whatIDid": "I performed triplicate volumetric titrations with standardized NaOH, calculated molarity and pKa equivalence points via dimensional analysis, and verified precision within a 1.2% relative standard deviation.",
+        "whatItShows": "Proves Quantitative Analysis, Diagnostic Precision, and Medication Dosage Calculation Readiness.",
+        "externalUrl": "",
+        "actionLabel": "Inspect Chemistry Buffer & Titration Report",
+        "clinicalLink": "Quantitative Analysis & Medication Dosage Readiness",
+        "excerpt": [
+            "<strong>Experimental Objective:</strong> Standardized NaOH titrant was used to map the titration curve of a phosphate/carbonate buffer system, identifying the equivalence point and maximal buffering region where pH ≈ pKa.",
+            "<strong>Quantitative Precision:</strong> Triplicate titrations yielded a relative standard deviation under 1.2%, confirming strict adherence to volumetric glassware calibration, meniscus reading, and dimensional analysis.",
+            "<strong>Clinical Foundation:</strong> Mastering molarity, serial dilutions, and the carbonic acid–bicarbonate buffer equilibrium establishes the exact mathematical rigor needed for safe IV medication titration and interpreting respiratory vs. metabolic acidosis."
+        ],
+        "skills": [
+            "Quantitative Analysis",
+            "Diagnostic Precision",
+            "Buffer & pH Equilibrium",
+            "Volumetric Lab Precision",
+            "Medication Math Readiness"
+        ]
+    }
+];
+
+        // State
+        let academicArtifacts = JSON.parse(localStorage.getItem(STORAGE_KEY_ARTIFACTS)) || structuredClone(defaultAcademicArtifacts);
+        let isEditMode = false;
+        let currentFilter = 'all';
+
+        // DOM References
+        const artifactsGrid = document.getElementById('artifacts-grid');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const modal = document.getElementById('artifact-modal');
+        const artEditorModal = document.getElementById('artifact-editor-modal');
+        const headshotModal = document.getElementById('headshot-modal');
+        const toastBox = document.getElementById('toast-box');
+        const toastMessage = document.getElementById('toast-message');
+        let toastTimeout;
+
+        // Custom Toast Notification (No alert())
+        function showToast(message) {
+            toastMessage.textContent = message;
+            toastBox.classList.remove('hidden');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toastBox.classList.add('hidden');
+            }, 4000);
+        }
+
+        // Load Saved Text Edits & Headshot from localStorage
+        function loadSavedState() {
+            try {
+                const savedText = JSON.parse(localStorage.getItem(STORAGE_KEY_TEXT) || '{}');
+                document.querySelectorAll('[data-editable="true"][data-key]').forEach(el => {
+                    const key = el.dataset.key;
+                    if (savedText[key] !== undefined) {
+                        el.innerHTML = savedText[key];
+                    }
+                });
+
+                const savedHeadshot = localStorage.getItem(STORAGE_KEY_HEADSHOT);
+                if (savedHeadshot) {
+                    document.getElementById('headshot-img').src = savedHeadshot;
+                }
+            } catch (err) {
+                console.warn('Could not read saved edits from localStorage:', err);
+            }
+        }
+
+        // Save All Editable Text Fields to localStorage
+        function saveTextState() {
+            try {
+                const data = {};
+                document.querySelectorAll('[data-editable="true"][data-key]').forEach(el => {
+                    data[el.dataset.key] = el.innerHTML;
+                });
+                localStorage.setItem(STORAGE_KEY_TEXT, JSON.stringify(data));
+                pulseAutosave();
+            } catch (err) {
+                console.warn('Could not save text edits:', err);
+            }
+        }
+
+        function saveArtifactsState() {
+            try {
+                localStorage.setItem(STORAGE_KEY_ARTIFACTS, JSON.stringify(academicArtifacts));
+                pulseAutosave();
+            } catch (err) {
+                console.warn('Could not save artifacts:', err);
+            }
+        }
+
+        function pulseAutosave() {
+            const ind = document.getElementById('autosave-indicator');
+            if (!ind) return;
+            ind.textContent = '• Saved just now';
+            setTimeout(() => {
+                ind.textContent = '• Auto-saved locally';
+            }, 1800);
+        }
+
+        // Toggle Live Edit Mode
+        const toggleEditBtn = document.getElementById('toggle-edit-mode-btn');
+        const toggleEditLabel = document.getElementById('toggle-edit-label');
+        const editorStatusDot = document.getElementById('editor-status-dot');
+        const editorStatusBadge = document.getElementById('editor-status-badge');
+
+        function setEditMode(enabled) {
+            isEditMode = enabled;
+            document.body.classList.toggle('edit-mode-active', enabled);
+
+            document.querySelectorAll('[data-editable="true"]').forEach(el => {
+                el.setAttribute('contenteditable', enabled ? 'true' : 'false');
+            });
+
+            if (enabled) {
+                toggleEditLabel.textContent = 'Done Editing';
+                toggleEditBtn.classList.remove('bg-teal-600', 'hover:bg-teal-500');
+                toggleEditBtn.classList.add('bg-emerald-600', 'hover:bg-emerald-500');
+                editorStatusDot.classList.remove('bg-slate-400');
+                editorStatusDot.classList.add('bg-teal-400', 'animate-pulse');
+                editorStatusBadge.textContent = 'Edit Mode Active — Click any text to edit';
+                editorStatusBadge.classList.add('text-teal-300', 'border-teal-600/60');
+                showToast('Edit Mode enabled. Click any highlighted text to edit inline, or manage your photo and artifacts.');
+            } else {
+                saveTextState();
+                toggleEditLabel.textContent = 'Edit Site';
+                toggleEditBtn.classList.remove('bg-emerald-600', 'hover:bg-emerald-500');
+                toggleEditBtn.classList.add('bg-teal-600', 'hover:bg-teal-500');
+                editorStatusDot.classList.remove('bg-teal-400', 'animate-pulse');
+                editorStatusDot.classList.add('bg-slate-400');
+                editorStatusBadge.textContent = 'Preview Mode';
+                editorStatusBadge.classList.remove('text-teal-300', 'border-teal-600/60');
+            }
+        }
+
+        toggleEditBtn.addEventListener('click', () => setEditMode(!isEditMode));
+
+        // Auto-save inline edits on input/blur
+        document.addEventListener('input', (e) => {
+            if (isEditMode && e.target.matches('[data-editable="true"]')) {
+                saveTextState();
+            }
+        });
+
+        // Hide / Show Editor Toolbar
+        const liveEditorBar = document.getElementById('live-editor-bar');
+        const showEditorBarBtn = document.getElementById('show-editor-bar-btn');
+        document.getElementById('hide-editor-bar-btn').addEventListener('click', () => {
+            if (isEditMode) setEditMode(false);
+            liveEditorBar.classList.add('hidden');
+            showEditorBarBtn.classList.remove('hidden');
+            showEditorBarBtn.classList.add('inline-flex');
+            showToast('Editor toolbar hidden. Click "Edit Page" in the bottom-left corner anytime to re-open.');
+        });
+        showEditorBarBtn.addEventListener('click', () => {
+            liveEditorBar.classList.remove('hidden');
+            showEditorBarBtn.classList.add('hidden');
+            showEditorBarBtn.classList.remove('inline-flex');
+        });
+
+        // Export Clean Standalone HTML File (with current edits baked in & toolbar hidden by default for recruiters)
+        document.getElementById('export-html-btn').addEventListener('click', () => {
+            const wasEditing = isEditMode;
+            if (wasEditing) setEditMode(false);
+
+            // Clone document to clean up transient states before serializing
+            const clone = document.documentElement.cloneNode(true);
+            const cloneBody = clone.querySelector('body');
+            cloneBody.classList.remove('edit-mode-active');
+            clone.querySelectorAll('[contenteditable]').forEach(el => el.removeAttribute('contenteditable'));
+
+            // Hide editor bar by default in the exported recruiter file, keeping the subtle bottom-left pill available
+            const cloneBar = clone.querySelector('#live-editor-bar');
+            const clonePill = clone.querySelector('#show-editor-bar-btn');
+            if (cloneBar) cloneBar.classList.add('hidden');
+            if (clonePill) {
+                clonePill.classList.remove('hidden');
+                clonePill.classList.add('inline-flex');
+            }
+
+            // Bake current artifacts array into the exported script default so it works on any device/incognito window
+            const scripts = clone.querySelectorAll('script');
+            const lastScript = scripts[scripts.length - 1];
+            if (lastScript) {
+                const serializedArtifacts = JSON.stringify(academicArtifacts, null, 4);
+                lastScript.textContent = lastScript.textContent.replace(
+                    /const defaultAcademicArtifacts = \[[\s\S]*?\n        \];/,
+                    `const defaultAcademicArtifacts = ${serializedArtifacts};`
+                );
+            }
+
+            const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'aydin_alexander_kazim_portfolio.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+
+            if (wasEditing) setEditMode(true);
+            showToast('Exported updated standalone HTML file (aydin_alexander_kazim_portfolio.html).');
+        });
+
+        // Reset Site to Default (Uses custom confirmation toast + double-click safeguard, no confirm())
+        let resetArmed = false;
+        let resetArmTimer;
+        const resetBtn = document.getElementById('reset-site-btn');
+        resetBtn.addEventListener('click', () => {
+            if (!resetArmed) {
+                resetArmed = true;
+                resetBtn.classList.add('bg-rose-700', 'text-white');
+                showToast('Click Reset again within 4 seconds to restore all original text and artifacts.');
+                resetArmTimer = setTimeout(() => {
+                    resetArmed = false;
+                    resetBtn.classList.remove('bg-rose-700', 'text-white');
+                }, 4000);
+            } else {
+                clearTimeout(resetArmTimer);
+                localStorage.removeItem(STORAGE_KEY_TEXT);
+                localStorage.removeItem(STORAGE_KEY_ARTIFACTS);
+                localStorage.removeItem(STORAGE_KEY_HEADSHOT);
+                location.reload();
+            }
+        });
+
+        // Headshot Upload & URL Logic
+        document.getElementById('open-headshot-modal-btn').addEventListener('click', () => {
+            headshotModal.classList.remove('hidden');
+            headshotModal.classList.add('flex');
+        });
+        document.getElementById('close-headshot-modal-btn').addEventListener('click', () => {
+            headshotModal.classList.add('hidden');
+            headshotModal.classList.remove('flex');
+        });
+
+        document.getElementById('headshot-file-input').addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(event) {
+                const img = new Image();
+                img.onload = function() {
+                    // Resize to reasonable web dimensions (max 400px) so localStorage & HTML stay fast
+                    const canvas = document.createElement('canvas');
+                    const maxDim = 400;
+                    let w = img.width;
+                    let h = img.height;
+                    if (w > maxDim || h > maxDim) {
+                        if (w > h) { h = Math.round((h * maxDim) / w); w = maxDim; }
+                        else { w = Math.round((w * maxDim) / h); h = maxDim; }
+                    }
+                    canvas.width = w;
+                    canvas.height = h;
+                    const ctx = canvas.getContext('2d');
+                    ctx.drawImage(img, 0, 0, w, h);
+                    const dataUrl = canvas.toDataURL('image/jpeg', 0.85);
+                    document.getElementById('headshot-img').src = dataUrl;
+                    localStorage.setItem(STORAGE_KEY_HEADSHOT, dataUrl);
+                    headshotModal.classList.add('hidden');
+                    headshotModal.classList.remove('flex');
+                    showToast('Headshot updated and saved locally.');
+                };
+                img.src = event.target.result;
+            };
+            reader.readAsDataURL(file);
+        });
+
+        document.getElementById('apply-headshot-url-btn').addEventListener('click', () => {
+            const url = document.getElementById('headshot-url-input').value.trim();
+            if (!url) return;
+            document.getElementById('headshot-img').src = url;
+            localStorage.setItem(STORAGE_KEY_HEADSHOT, url);
+            headshotModal.classList.add('hidden');
+            headshotModal.classList.remove('flex');
+            showToast('Headshot URL applied.');
+        });
+
+        // Render Academic Artifacts Grid
+        function renderArtifacts(filter = currentFilter) {
+            currentFilter = filter;
+            const filtered = filter === 'all'
+                ? academicArtifacts
+                : academicArtifacts.filter(item => item.category === filter);
+
+            document.getElementById('artifact-count-stat').textContent = academicArtifacts.length;
+            document.getElementById('filter-all-count').textContent = academicArtifacts.length;
+
+            artifactsGrid.innerHTML = filtered.map(item => `
+                <article class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200 shadow-xs hover:border-teal-600 transition-colors flex flex-col justify-between group relative">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-lg bg-teal-50 text-teal-800 border border-teal-200 text-xs font-semibold">
+                                ${categoryLabels[item.category] || 'Coursework'}
+                            </span>
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs text-slate-600 font-medium">${item.format}</span>
+                                <!-- Edit & Delete Buttons (Visible in Edit Mode) -->
+                                <button type="button" onclick="openArtifactEditor('${item.id}')" title="Edit Artifact" class="edit-only p-1.5 rounded-lg bg-teal-50 hover:bg-teal-100 text-teal-700 border border-teal-200">
+                                    <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                                </button>
+                                <button type="button" onclick="deleteArtifact('${item.id}')" title="Delete Artifact" class="edit-only p-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200">
+                                    <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <h3 class="font-display font-bold text-lg sm:text-xl text-navy-900 group-hover:text-teal-700 transition-colors leading-snug mb-4">
+                            ${item.title}
+                        </h3>
+
+                        <!-- Step 2 Required 3-Part Breakdown -->
+                        <div class="space-y-2.5 text-sm text-slate-700 leading-relaxed mb-5">
+                            <p><strong class="text-navy-900 font-semibold">What it is:</strong> ${item.whatItIs}</p>
+                            <p><strong class="text-navy-900 font-semibold">What I did:</strong> ${item.whatIDid}</p>
+                            <p><strong class="text-teal-800 font-semibold">What it shows:</strong> ${item.whatItShows}</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
+                        <span class="text-xs text-slate-600 font-medium">${item.course}</span>
+                        <div class="flex items-center gap-2">
+                            ${item.externalUrl ? `
+                                <a href="${item.externalUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-xs font-semibold transition-colors">
+                                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                                    <span>Open Doc</span>
+                                </a>
+                            ` : ''}
+                            <button type="button" onclick="openArtifactModal('${item.id}')" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-navy-900 hover:bg-teal-600 text-white text-xs font-semibold transition-colors shrink-0">
+                                <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+                                <span>${item.actionLabel || 'Inspect Artifact'}</span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+
+            lucide.createIcons();
+        }
+
+        // Add / Edit / Delete Artifact Handlers
+        document.getElementById('add-artifact-btn').addEventListener('click', () => openArtifactEditor(null));
+
+        window.openArtifactEditor = function(id) {
+            const form = document.getElementById('artifact-editor-form');
+            form.reset();
+            if (id) {
+                const item = academicArtifacts.find(a => a.id === id);
+                if (!item) return;
+                document.getElementById('art-editor-heading').textContent = 'Edit Academic Artifact';
+                document.getElementById('edit-art-id').value = item.id;
+                document.getElementById('edit-art-category').value = item.category;
+                document.getElementById('edit-art-course').value = item.course;
+                document.getElementById('edit-art-title').value = item.title;
+                document.getElementById('edit-art-format').value = item.format;
+                document.getElementById('edit-art-what').value = item.whatItIs;
+                document.getElementById('edit-art-did').value = item.whatIDid;
+                document.getElementById('edit-art-shows').value = item.whatItShows;
+                document.getElementById('edit-art-url').value = item.externalUrl || '';
+                document.getElementById('edit-art-excerpt').value = (item.excerpt || []).map(p => p.replace(/<[^>]+>/g, '')).join('\n\n');
+            } else {
+                document.getElementById('art-editor-heading').textContent = 'Add New Academic Artifact';
+                document.getElementById('edit-art-id').value = '';
+            }
+            artEditorModal.classList.remove('hidden');
+            artEditorModal.classList.add('flex');
+        };
+
+        function closeArtifactEditor() {
+            artEditorModal.classList.add('hidden');
+            artEditorModal.classList.remove('flex');
+        }
+        document.getElementById('close-art-editor-btn').addEventListener('click', closeArtifactEditor);
+        document.getElementById('cancel-art-editor-btn').addEventListener('click', closeArtifactEditor);
+
+        document.getElementById('artifact-editor-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const existingId = document.getElementById('edit-art-id').value;
+            const category = document.getElementById('edit-art-category').value;
+            const course = document.getElementById('edit-art-course').value.trim();
+            const title = document.getElementById('edit-art-title').value.trim();
+            const format = document.getElementById('edit-art-format').value.trim();
+            const whatItIs = document.getElementById('edit-art-what').value.trim();
+            const whatIDid = document.getElementById('edit-art-did').value.trim();
+            const whatItShows = document.getElementById('edit-art-shows').value.trim();
+            const externalUrl = document.getElementById('edit-art-url').value.trim();
+            const rawExcerpt = document.getElementById('edit-art-excerpt').value.trim();
+            const excerptParagraphs = rawExcerpt
+                ? rawExcerpt.split(/\n+/).map(p => p.trim()).filter(Boolean)
+                : [whatItIs, whatIDid, whatItShows];
+
+            if (existingId) {
+                const idx = academicArtifacts.findIndex(a => a.id === existingId);
+                if (idx !== -1) {
+                    academicArtifacts[idx] = {
+                        ...academicArtifacts[idx],
+                        category,
+                        course,
+                        title,
+                        format,
+                        whatItIs,
+                        whatIDid,
+                        whatItShows,
+                        externalUrl,
+                        excerpt: excerptParagraphs
+                    };
+                }
+                showToast('Academic artifact updated.');
+            } else {
+                academicArtifacts.push({
+                    id: 'artifact-' + Date.now(),
+                    category,
+                    course,
+                    title,
+                    format,
+                    whatItIs,
+                    whatIDid,
+                    whatItShows,
+                    externalUrl,
+                    actionLabel: 'Inspect Artifact',
+                    clinicalLink: categoryLabels[category] || 'Clinical Foundations',
+                    excerpt: excerptParagraphs,
+                    skills: [categoryLabels[category] || 'Coursework', 'Evidence-Based Care']
+                });
+                showToast('New academic artifact added.');
+            }
+
+            saveArtifactsState();
+            renderArtifacts(currentFilter);
+            closeArtifactEditor();
+        });
+
+        window.deleteArtifact = function(id) {
+            if (academicArtifacts.length <= 1) {
+                showToast('At least one artifact must remain visible.');
+                return;
+            }
+            academicArtifacts = academicArtifacts.filter(a => a.id !== id);
+            saveArtifactsState();
+            renderArtifacts(currentFilter);
+            showToast('Artifact removed.');
+        };
+
+        // Filter Button Click Handlers
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-navy-900', 'text-white', 'shadow-xs');
+                    b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-300');
+                });
+                btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-300');
+                btn.classList.add('bg-navy-900', 'text-white', 'shadow-xs');
+                renderArtifacts(btn.dataset.filter);
+            });
+        });
+
+        // Open Artifact Preview Modal
+        let currentModalArtifact = null;
+        window.openArtifactModal = function(id) {
+            const item = academicArtifacts.find(a => a.id === id);
+            if (!item) return;
+            currentModalArtifact = item;
+
+            document.getElementById('modal-category-badge').textContent = categoryLabels[item.category] || 'Coursework';
+            document.getElementById('modal-course').textContent = item.course;
+            document.getElementById('modal-title').textContent = item.title;
+            document.getElementById('modal-format').textContent = item.format;
+            document.getElementById('modal-clinical-link').textContent = item.clinicalLink;
+
+            const extBtn = document.getElementById('modal-external-link-btn');
+            if (item.externalUrl) {
+                extBtn.href = item.externalUrl;
+                extBtn.classList.remove('hidden');
+            } else {
+                extBtn.classList.add('hidden');
+            }
+
+            document.getElementById('modal-excerpt').innerHTML = item.excerpt
+                .map(paragraph => `<p>${paragraph}</p>`)
+                .join('');
+
+            document.getElementById('modal-skills').innerHTML = (item.skills || [])
+                .map(skill => `<span class="px-3 py-1 rounded-lg bg-teal-50 text-teal-800 border border-teal-200 text-xs font-semibold">${skill}</span>`)
+                .join('');
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            lucide.createIcons();
+        };
+
+        function closeArtifactModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('close-modal-btn').addEventListener('click', closeArtifactModal);
+        document.getElementById('close-modal-footer-btn').addEventListener('click', closeArtifactModal);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeArtifactModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                if (!modal.classList.contains('hidden')) closeArtifactModal();
+                if (!artEditorModal.classList.contains('hidden')) closeArtifactEditor();
+                if (!headshotModal.classList.contains('hidden')) {
+                    headshotModal.classList.add('hidden');
+                    headshotModal.classList.remove('flex');
+                }
+            }
+        });
+
+        // Request Full Document from Modal -> Pre-fills Contact Form
+        document.getElementById('request-full-doc-btn').addEventListener('click', () => {
+            if (!currentModalArtifact) return;
+            const title = currentModalArtifact.title;
+            closeArtifactModal();
+            const messageInput = document.getElementById('sender-message');
+            messageInput.value = `Hi Aydin, I reviewed your academic artifact "${title}" on your portfolio and would like to request the full redacted copy.`;
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => messageInput.focus(), 500);
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Clipboard Helper (Using document.execCommand('copy') fallback per environment constraints)
+        function copyToClipboard(text, successMsg) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                showToast(successMsg);
+            } catch (err) {
+                showToast('Unable to copy automatically. Please copy manually.');
+            }
+            document.body.removeChild(textarea);
+        }
+
+        // Print / Save Résumé as PDF
+        document.getElementById('print-resume-btn').addEventListener('click', () => {
+            window.print();
+        });
+
+        // Copy Email Button
+        document.getElementById('copy-email-btn').addEventListener('click', () => {
+            copyToClipboard('aydinkazim139@gmail.com', 'Copied aydinkazim139@gmail.com to your clipboard.');
+        });
+
+        // Copy Plain-Text Résumé Summary
+        document.getElementById('copy-resume-btn').addEventListener('click', () => {
+            const resumeEl = document.getElementById('printable-resume');
+            const cleanText = resumeEl ? resumeEl.innerText.replace(/\n{3,}/g, '\n\n').trim() : '';
+            copyToClipboard(cleanText, 'Plain-text résumé copied to your clipboard.');
+        });
+
+        // Recruiter Contact Form Submission
+        document.getElementById('recruiter-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('sender-name').value.trim();
+            const org = document.getElementById('sender-org').value.trim();
+            showToast(`Thank you, ${name} (${org}). Your message has been prepared for Aydin Alexander Kazim.`);
+            e.target.reset();
+        });
+
+        // Initialize on load
+        window.addEventListener('DOMContentLoaded', () => {
+            loadSavedState();
+            renderArtifacts('all');
+            lucide.createIcons();
+        });
+    </script>
+
+</body></html>
